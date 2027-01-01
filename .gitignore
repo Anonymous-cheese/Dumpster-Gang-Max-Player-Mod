@@ -1,0 +1,10 @@
+/bin/
+/.vs/
+*.exe
+*.dll
+*.pdb
+*.zip
+!/payload/SixPlayers-0.2.1.zip
+*.restore
+*.user
+*.log

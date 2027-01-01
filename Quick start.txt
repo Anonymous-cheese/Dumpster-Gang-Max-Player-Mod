@@ -1,0 +1,49 @@
+DUMPSTER GANG MAX PLAYER MOD
+Steam for 64-bit Windows 10 and 11
+
+Dumpster-Gang-Max-Player-Mod.exe includes Six Players 0.2.1 and UE4SS 4.0.0.
+The installer runs offline.
+
+QUICK START
+
+1. Close Dumpster Gang and disable any other lobby size mods.
+2. Open Dumpster-Gang-Max-Player-Mod.exe and check the game folder.
+   If needed, use Browse to select RaccoonGame.exe. To find it, right-click
+   Dumpster Gang in Steam and choose Manage > Browse local files.
+3. Pick the total player count and click Install mod. Wait for Files verified.
+4. Launch the game through Steam. Choose Play With Friends > Host to start a NEW lobby.
+
+Try the host first. Six slots means one host and five friends. Other lobby sizes
+are experimental. The mod targets game 1.0.2.1, Steam build 27465015.
+A successful install verifies files only. Client requirements, extra joins, level
+transitions and voice chat still need online testing for this mod version.
+
+CHANGE OR UNDO
+
+Close the game, reopen this installer and select the same game folder.
+Choose a different number and click Apply changes to adjust the limit.
+Undo setup returns to the state before the first change made by this installer.
+Keep SixPlayers.restore in the game folder for this purpose. An older script may
+be restored. Setup keeps existing loaders and leaves shared loaders in place.
+If you manage mods separately, avoid changing this script in both tools.
+
+CHECK A LOBBY
+
+After hosting, press F8 in game. Open the following file under your game folder.
+
+RaccoonGame\Binaries\Win64\ue4ss\UE4SS.log
+
+Look for the latest DumpsterGangSixPlayers lines, the selected CachedMaxPlayers
+value and Session hooks registered=5/5. Invite another player to test the limit.
+Do not share the full log. It may contain private identifiers or invite codes.
+
+ABOUT THIS INSTALLER
+
+This is an unofficial, unsigned Windows utility. Windows may show a publisher
+warning. Only run files from a source you trust. It uses the built-in .NET
+Framework and your current Windows permissions. It does not change permissions,
+touch saves or sign into Steam. It checks the built-in mod package and the
+files it installs.
+
+UE4SS 4.0.0
+https://github.com/UE4SS-RE/RE-UE4SS/releases/tag/v4.0.0
